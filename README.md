@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Jeremy</h1>
 <h3 align="center">DevRel / Community Professional, Herder of cats</h3>
 
-*Updated at: 2026-12-13T16:45:34Z*
+*Updated at: 2026-12-14T06:49:48Z*
 
 
 
